@@ -1,0 +1,87 @@
+.title{
+    font-size: 25px;
+    color: #f2c03b;
+    font-weight: bold;
+}
+.pic{
+    width: 400px;
+    transition:all 3s;
+}
+.pic:hover{
+    cursor: pointer;
+    transform: scale(1.2);
+}
+.nav a:hover{
+    color: #f2c03b;
+}
+.badge{
+  position: relative;
+  bottom: 120px;
+  transition: all 3s;
+}
+.card:hover{
+    border: 2px #f2c03b solid;
+    cursor: pointer;
+    transform: scale(1.0);
+}
+.started{
+    background-color:#f2c03b ;
+    color: rgb(255,255,255);
+    font-weight: bold;
+    border-radius: 35px;
+    padding: 10px 20px;
+    box-shadow: 2px 2px 20px #f2c03b;
+}
+.started:hover{
+    background-color: black;
+    cursor: pointer;
+    color: #f2c03b;
+    border: 1px #f2c03b;
+}
+.explore{
+    border-radius:25px ;
+    padding: 10px 35px;
+    border: 2px rgb(34, 38, 53) solid;
+}
+.explore:hover{
+  cursor: pointer;
+  background-color:white ;
+  color: black;
+}
+.buy{
+    font-weight: bold;
+    border-radius:20px ;
+    cursor: pointer;
+}
+.box{
+    border-radius:50% ;
+}
+.dabba{
+    position: relative;
+    top: -50px;
+}
+.can{
+    transition: all 3s;
+}
+.can:hover{
+    transform: scale(1.2);
+    cursor: pointer;
+}
+.bmw{
+    transition: all 5s;
+}
+.bmw:hover{
+    transform: scale(1.1); 
+    cursor: pointer;
+}
+.car{
+    border-radius:25px ;
+    padding: 10px 35px;
+    border: 2px rgb(34, 38, 53);
+    transition: all 3s;
+}
+.car:hover{
+    cursor: pointer;
+   transform: scale(1.1);
+border: 3px yellow solid;
+}
